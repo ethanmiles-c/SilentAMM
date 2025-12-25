@@ -1,0 +1,68 @@
+.swap-toggle {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.swap-tab {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  color: #e2e8f0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.swap-tab.active {
+  border-color: rgba(94, 234, 212, 0.4);
+  background: linear-gradient(90deg, rgba(94, 234, 212, 0.12), rgba(99, 102, 241, 0.14));
+}
+
+.input-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.text-input {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.text-input:focus {
+  outline: 2px solid rgba(94, 234, 212, 0.4);
+}
+
+.quote-box {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px;
+  margin: 10px 0 16px 0;
+}
+
+.quote-value {
+  margin: 4px 0 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.helper-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.full-width {
+  width: 100%;
+  margin-top: 4px;
+}
