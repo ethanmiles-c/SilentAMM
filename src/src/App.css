@@ -1,0 +1,7 @@
+#root {
+  min-height: 100vh;
+  background: radial-gradient(circle at 10% 20%, rgba(34, 211, 238, 0.08), transparent 35%),
+    radial-gradient(circle at 90% 10%, rgba(129, 140, 248, 0.1), transparent 40%),
+    linear-gradient(180deg, #0f172a, #030712 65%);
+  color: #e2e8f0;
+}
